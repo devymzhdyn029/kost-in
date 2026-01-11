@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Daftar - KOST.In</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <section class="header">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#4f46e5" d="M0,160 C240,260 480,60 720,120 960,180 1200,100 1440,140 L1440,0 L0,0 Z"></path>
+    </svg>
+  </section>
+
+  <!-- FORM -->
+  <main class="form-wrapper">
+    <!-- FORM pakai onsubmit -->
+    <form class="form-box" onsubmit="register(event)">
+      <label>Email</label>
+      <input type="email" placeholder="email@gmail.com" required>
+
+      <label>Nomor Handphone</label>
+      <input type="text" placeholder="08xxxxxxxxxx" required>
+
+      <label>Kata Sandi</label>
+      <input type="password" placeholder="********" required>
+
+      <!-- button HARUS submit -->
+      <button type="submit" class="btn-main">Daftar Akun</button>
+
+      <div class="form-link">
+        Sudah punya akun? <a href="login.html">Masuk</a>
+      </div>
+    </form>
+  </main>
+
+  <!-- SCRIPT REGISTER -->
+  <script>
+    function register(e) {
+      e.preventDefault(); // stop reload
+      window.location.href = "home.html";
+    }
+  </script>
+
+</body>
+</html>

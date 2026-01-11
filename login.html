@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Masuk - KOST.In</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <section class="header">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#4f46e5" d="M0,160 C240,260 480,60 720,120 960,180 1200,100 1440,140 L1440,0 L0,0 Z"></path>
+    </svg>
+  </section>
+
+  <!-- FORM -->
+  <main class="form-wrapper">
+    <!-- FORM pakai onsubmit -->
+    <form class="form-box" onsubmit="login(event)">
+      <label>Email</label>
+      <input type="email" placeholder="email@gmail.com" required>
+
+      <label>Kata Sandi</label>
+      <input type="password" placeholder="********" required>
+
+      <div class="form-link right">
+        <a href="#">Lupa Password?</a>
+      </div>
+
+      <!-- button HARUS type submit -->
+      <button type="submit" class="btn-main">Masuk</button>
+
+      <div class="form-link">
+        Belum punya akun? <a href="register.html">Daftar</a>
+      </div>
+    </form>
+  </main>
+
+  <!-- SCRIPT LOGIN -->
+  <script>
+    function login(e) {
+      e.preventDefault(); // stop reload
+      window.location.href = "home.html";
+    }
+  </script>
+
+</body>
+</html>

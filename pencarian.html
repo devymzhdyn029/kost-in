@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pencarian - KOST.In</title>
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .search-page-header {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .search-input-pill {
+            flex: 1;
+            background: #e0e0e0;
+            border-radius: 8px;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            margin-left: 15px;
+        }
+        .search-input-pill input {
+            background: transparent;
+            border: none;
+            width: 100%;
+            margin-left: 10px;
+            font-weight: 600;
+            color: #555;
+            outline: none;
+        }
+        
+        /* Kartu Hasil Pencarian (Layout Khusus) */
+        .result-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .result-img-wrapper {
+            position: relative;
+            height: 180px;
+        }
+        .result-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .badge-gender {
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: white;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-size: 14px;
+            border-bottom-right-radius: 10px;
+        }
+        .badge-gender.putra { color: #4f46e5; }
+        .badge-gender.putri { color: #e91e63; }
+
+        .blue-info-bar {
+            background: #4f46e5; /* Biru Utama */
+            color: white;
+            padding: 5px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .star-rating {
+            color: #ffc107; /* Kuning */
+        }
+        
+        .result-body {
+            padding: 15px;
+        }
+        .result-top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .result-title {
+            font-size: 18px;
+            font-weight: 800;
+            margin: 0;
+            color: #000;
+        }
+        .result-price {
+            text-align: right;
+            color: #4f46e5;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .result-price small {
+            display: block;
+            color: #4f46e5;
+            font-weight: normal;
+            font-size: 12px;
+        }
+        .result-loc {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        
+        .facility-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+            margin-top: 5px;
+        }
+        .left-icons i, .right-icons i {
+            margin-right: 8px;
+            color: #000;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body style="background: #fff;">
+
+    <div class="home-page" style="background: #fff; min-height: 100vh;">
+        
+        <div class="search-page-header">
+            <a href="home.html" style="color: #666; font-size: 24px;"><i class="fas fa-arrow-left"></i></a>
+            
+            <div class="search-input-pill">
+                <i class="fas fa-search" style="color: #666;"></i>
+                <input type="text" value="Kost Unsap University">
+                <i class="fas fa-times-circle" style="color: #999; cursor: pointer;"></i>
+            </div>
+        </div>
+
+        <div class="home-content" style="padding-top: 0;">
+            
+            <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 20px;">24 hasil kost ditemukan</h4>
+
+            <div class="result-card" onclick="window.location.href='detail.html'" style="cursor: pointer;">
+                <div class="result-img-wrapper">
+                    <span class="badge-gender putra">Putra</span>
+                    <img src="assets/img/kost1.jpg" alt="Kost Yolanda">
+                </div>
+                
+                <div class="blue-info-bar">
+                    <span>Tersedia 4 dari 12 kamar</span>
+                    <span class="star-rating"><i class="fas fa-star"></i> 4.7</span>
+                </div>
+
+                <div class="result-body">
+                    <div class="result-top-row">
+                        <div>
+                            <h3 class="result-title">Kost Yolanda</h3>
+                            <div class="result-loc"><i class="fas fa-map-marker-alt"></i> Angkrek</div>
+                        </div>
+                        <div class="result-price">
+                            Rp.650.000 - Rp.950.000
+                            <small>Per bulan</small>
+                        </div>
+                    </div>
+
+                    <div style="font-size: 12px; font-weight: bold; margin-bottom: 5px;">Fasilitas</div>
+                    
+                    <div class="facility-row">
+                        <div class="left-icons">
+                            <i class="fas fa-bed"></i>
+                            <i class="fas fa-wifi"></i> <i class="fas fa-door-closed"></i>
+                        </div>
+                        <div class="right-icons">
+                            <span style="font-size: 12px; font-weight: bold; margin-right: 10px;">Aturan</span>
+                            <i class="fas fa-history"></i>
+                            <i class="fas fa-user-friends"></i>
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-img-wrapper">
+                    <span class="badge-gender putri" style="color: #4f46e5;">Putri</span> <img src="assets/img/kost2.jpg" alt="Kost Pelangi">
+                </div>
+                
+                <div class="blue-info-bar">
+                    <span>Tersedia 5 dari 14 kamar</span>
+                    <span class="star-rating"><i class="fas fa-star"></i> 4.6</span>
+                </div>
+
+                <div class="result-body">
+                    <div class="result-top-row">
+                        <div>
+                            <h3 class="result-title">Kost Pelangi</h3>
+                            <div class="result-loc"><i class="fas fa-map-marker-alt"></i> Angkrek</div>
+                        </div>
+                        <div class="result-price">
+                            Rp.650.000 - Rp.850.000
+                            <small>Per bulan</small>
+                        </div>
+                    </div>
+
+                    <div style="font-size: 12px; font-weight: bold; margin-bottom: 5px;">Fasilitas</div>
+                    
+                    <div class="facility-row">
+                        <div class="left-icons">
+                            <i class="fas fa-bed"></i>
+                            <i class="fas fa-wifi"></i>
+                            <i class="fas fa-door-closed"></i>
+                        </div>
+                        <div class="right-icons">
+                            <span style="font-size: 12px; font-weight: bold; margin-right: 10px;">Aturan</span>
+                            <i class="fas fa-history"></i>
+                            <i class="fas fa-user-friends"></i>
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div> </div>
+
+</body>
+</html>
